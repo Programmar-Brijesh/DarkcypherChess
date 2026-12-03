@@ -1,0 +1,13 @@
+{
+  "siteUrl": "",
+  "urls": {
+    "home": "./",
+    "features": "#features",
+    "technology": "#technology",
+    "roadmap": "#roadmap",
+    "docs": "docs/",
+    "download": "download/",
+    "appDownload": "https://github.com/Programmar-Brijesh",
+    "github": "https://github.com/Programmar-Brijesh"
+  }
+}

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DarkCypher Chess Documentation | Setup, Architecture & Roadmap</title>
+  <meta name="description"
+    content="Official DarkCypher Chess project documentation by Brijesh Verma (Programmer Brijesh). Learn about its Flutter and Dart stack, features, architecture, installation and roadmap.">
+  <meta name="keywords"
+    content="DarkCypher Chess documentation, Flutter chess app setup, Dart project architecture, Programmer Brijesh, Brijesh Verma">
+  <meta name="author" content="Brijesh Verma">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="./" data-site-url="docs">
+  <meta property="og:site_name" content="DarkCypher Chess">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="DarkCypher Chess Documentation">
+  <meta property="og:description" content="Setup guide, architecture, features and roadmap for DarkCypher Chess.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="./" data-site-url-content="docs">
+  <meta property="og:image" content="../assets/og-image.png" data-site-asset-content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DarkCypher Chess Documentation — Setup, Architecture and Roadmap.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DarkCypher Chess Documentation">
+  <meta name="twitter:description" content="Setup guide, architecture, features and roadmap for DarkCypher Chess.">
+  <meta name="twitter:image" content="../assets/og-image.png" data-site-asset-content="assets/og-image.png">
+  <meta name="twitter:image:alt" content="DarkCypher Chess Documentation">
+  <meta name="theme-color" content="#08090c">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/redesign.css">
+  <script type="application/ld+json" data-site-schema data-site-schema-page="docs">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "DarkCypher Chess Documentation | Setup, Architecture & Roadmap",
+    "description": "Official DarkCypher Chess project documentation by Brijesh Verma (Programmer Brijesh).",
+    "url": "",
+    "mainEntityOfPage": "",
+    "image": "",
+    "codeRepository": "https://github.com/Programmar-Brijesh",
+    "author": {
+      "@type": "Person",
+      "name": "Brijesh Verma",
+      "alternateName": "Programmer Brijesh"
+    }
+  }
+  </script>
+</head>
+
+<body class="docs-body">
+  <header class="site-header">
+    <a class="brand" href="../index.html" data-site-url="home"><span class="brand-mark">♞</span><span>DARK<span
+          class="gold">CYPHER</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav"><a href="../index.html#features" data-site-url="features">Features</a><a
+        href="../index.html#roadmap" data-site-url="roadmap">Roadmap</a><a href="index.html" data-site-url="docs"
+        aria-current="page">Documentation</a><a href="../download/index.html" data-site-url="download">Download</a><a class="nav-cta" href="https://github.com/Programmar-Brijesh"
+        data-site-url="github" target="_blank" rel="noopener">GitHub ↗</a></nav>
+  </header>
+  <div class="docs-layout">
+    <aside class="sidebar">
+      <p class="eyebrow">DOCUMENTATION</p><a href="#overview">Overview</a><a href="#features">Features</a><a
+        href="#requirements">Requirements</a><a href="#installation">Installation</a><a href="#architecture">Project
+        Architecture</a><a href="#animations">Animation System</a><a href="#roadmap">Roadmap</a><a
+        href="#testing">Analysis & Testing</a><a href="#credits">Author & Credits</a><a class="back-link"
+        href="../index.html" data-site-url="home">← Back to landing page</a>
+    </aside>
+    <main class="docs-content">
+      <p class="eyebrow">DARKCYPHER CHESS / PROJECT DOCUMENTATION</p>
+      <h1>Project <span class="gold">Documentation</span></h1>
+      <p class="docs-lead">A practical guide to the documented features, technology, project structure and setup process
+        for DarkCypher - Chess.</p>
+      <div class="notice"><strong>Roadmap status:</strong> All four phases are marked complete on the project roadmap.
+      </div>
+
+      <section id="overview" class="doc-section">
+        <h2>1. Overview</h2>
+        <p><strong>DarkCypher - Chess</strong> is a premium, modern chess application built with Flutter and Dart. Its
+          design direction uses a dark-luxury aesthetic, cinematic motion and a structured application foundation.</p>
+        <p><strong>Tagline:</strong> Classic Strategy. Pure Chess.</p>
+        <p><strong>Developer:</strong> Brijesh Verma, also known as Programmer Brijesh.</p>
+      </section>
+
+      <section id="features" class="doc-section">
+        <h2>2. Features & Highlights</h2>
+        <h3>2.1 Cinematic full-screen intro</h3>
+        <ul>
+          <li>Perspective 8×8 chess-world background with staggered isometric tiles.</li>
+          <li>Tactical knight L-move animation with scaling and impact highlights.</li>
+          <li>Diagonal light sweep and floating ambient ember particles.</li>
+          <li>Square-framed gold glowing logo reveal.</li>
+        </ul>
+        <h3>2.2 Luxury dark aesthetic</h3>
+        <ul>
+          <li>Deep obsidian (<code>#07080B</code>) and charcoal background gradients.</li>
+          <li>Gold (<code>#D4AF37</code>) and bronze accent palette.</li>
+          <li>Modern typography with responsive letter spacing.</li>
+        </ul>
+        <h3>2.3 Cross-platform direction</h3>
+        <p>The README lists Android, iOS, Web, macOS, Windows and Linux as target platforms. Actual build, testing and
+          release availability should be verified separately for each platform.</p>
+        <h3>2.4 Animation approach</h3>
+        <p>The intro uses Flutter core animation primitives, including <code>AnimationController</code>,
+          <code>CustomPainter</code> and <code>AnimatedBuilder</code>, avoiding a heavy third-party animation dependency
+          for this experience.</p>
+      </section>
+
+      <section id="requirements" class="doc-section">
+        <h2>3. Requirements</h2>
+        <ul>
+          <li>Flutter SDK 3.12.2 or higher, as specified by the project README.</li>
+          <li>Dart SDK.</li>
+          <li>Android Studio, Visual Studio Code or IntelliJ IDEA.</li>
+          <li>A connected device or emulator for running the app.</li>
+          <li>Git for cloning the source repository.</li>
+        </ul>
+      </section>
+
+      <section id="installation" class="doc-section">
+        <h2>4. Installation & Setup</h2>
+        <p>Clone the repository and move into the project directory:</p>
+        <pre><code>git clone <span data-site-text="repositoryClone">https://github.com/Programmar-Brijesh.git</span>
+cd <span data-site-text="repositoryDir">Programmar-Brijesh</span></code></pre>
+        <p>Install the Flutter dependencies:</p>
+        <pre><code>flutter pub get</code></pre>
+        <p>Run static analysis and automated tests:</p>
+        <pre><code>flutter analyze
+flutter test</code></pre>
+        <p>Launch the application on a connected device or emulator:</p>
+        <pre><code>flutter run</code></pre>
+        <p class="muted">Use the Flutter version compatible with the project environment. The commands above are taken
+          from the project README.</p>
+      </section>
+
+      <section id="architecture" class="doc-section">
+        <h2>5. Project Architecture</h2>
+        <p>The documented structure follows a feature-first organization. The current README shows the splash feature
+          presentation layer and the app entry point.</p>
+        <pre><code>darkcypher_chess/
+├── android/                 # Android platform configuration
+├── assets/
+│   └── images/
+│       └── chess_logo.png   # Chess brand logo
+├── lib/
+│   ├── features/
+│   │   └── splash/
+│   │       └── presentation/
+│   │           └── splash_screen.dart
+│   └── main.dart            # App entry point and routing
+├── test/
+│   └── widget_test.dart     # UI and navigation tests
+└── pubspec.yaml             # Project metadata and assets</code></pre>
+        <p>This tree reflects the structure described in the supplied README; expand it as additional features are
+          implemented.</p>
+      </section>
+
+      <section id="animations" class="doc-section">
+        <h2>6. Animation System</h2>
+        <div class="mini-grid">
+          <article><b>AnimationController</b>
+            <p>Coordinates animation timing and progression.</p>
+          </article>
+          <article><b>CustomPainter</b>
+            <p>Draws custom chess-world and visual elements.</p>
+          </article>
+          <article><b>AnimatedBuilder</b>
+            <p>Rebuilds animated portions of the interface efficiently.</p>
+          </article>
+        </div>
+        <p>The README states a performance goal of smooth 60+ FPS. Treat this as a project target unless it has been
+          measured on documented devices.</p>
+      </section>
+
+      <section id="roadmap" class="doc-section">
+        <h2>7. Development Roadmap</h2>
+        <div class="roadmap-list">
+          <div class="roadmap-row complete"><b>✓ Phase 1 · Completed</b><span>Brand identity, Android launcher
+              configuration and cinematic intro animation.</span></div>
+          <div class="roadmap-row complete"><b>✓ Phase 2 · Completed</b><span>Interactive 2D/3D chessboard, legal move
+              generation and piece animations.</span></div>
+          <div class="roadmap-row complete"><b>✓ Phase 3 · Completed</b><span>Stockfish engine integration, evaluation
+              bar and tactical analysis.</span></div>
+          <div class="roadmap-row complete"><b>✓ Phase 4 · Completed</b><span>Local Pass & Play, AI difficulty tiers and
+              online multiplayer.</span></div>
+        </div>
+        <p class="muted">Roadmap completion is a manually maintained project status.</p>
+      </section>
+
+      <section id="testing" class="doc-section">
+        <h2>8. Static Analysis & Testing</h2>
+        <p>The repository README documents these validation commands:</p>
+        <pre><code>flutter analyze
+flutter test</code></pre>
+        <p>Run them locally before publishing a new build. Add test coverage details here when verified against the
+          current repository.</p>
+      </section>
+
+      <section id="credits" class="doc-section">
+        <h2>9. Author & Credits</h2>
+        <p>Designed and developed by <strong>Brijesh Verma</strong>.</p>
+        <p><strong>Programmer Brijesh</strong></p>
+        <p class="gold">Made with ♥ by Developer Brijesh.</p>
+        <div class="doc-actions"><a class="button button-primary" href="https://github.com/Programmar-Brijesh"
+            data-site-url="github" target="_blank" rel="noopener">View GitHub Repository ↗</a><a
+            class="button button-secondary" href="../index.html" data-site-url="home">Back to Project Website</a></div>
+      </section>
+      <footer class="docs-footer">DarkCypher Chess Documentation · Brijesh Verma · Programmer Brijesh</footer>
+    </main>
+  </div>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+
+</html>
